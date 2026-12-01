@@ -3,6 +3,11 @@
    toutes les 6 heures) : ne pas modifier à la main. */
 window.RL.videos = [
  {
+  "id": "sky8kxdrFcA",
+  "title": "Pas de Black Friday pour Carole !",
+  "date": "2026-11-30T16:04:01+00:00"
+ },
+ {
   "id": "kPBhuwOpsgQ",
   "title": "Gary Grenier: Dans les coulisses de Biopic",
   "date": "2026-11-19T14:50:22+00:00"
@@ -71,10 +76,5 @@ window.RL.videos = [
   "id": "7zYPFudX9rc",
   "title": "Les fondatrices de Baume (Part 1)",
   "date": "2026-11-18T15:38:36+00:00"
- },
- {
-  "id": "1TaVEBgrLr8",
-  "title": "L'ordre de naissance influence le caractère ...",
-  "date": "2026-11-18T15:31:55+00:00"
  }
 ];
