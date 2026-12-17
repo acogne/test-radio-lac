@@ -3,6 +3,16 @@
    toutes les 6 heures) : ne pas modifier à la main. */
 window.RL.videos = [
  {
+  "id": "Npdy5nsPkf4",
+  "title": "Les oliviers de Begnins : Natahlie et Frederic Naef (Part 2)",
+  "date": "2026-12-17T10:51:26+00:00"
+ },
+ {
+  "id": "54l9YF0rpTM",
+  "title": "Les Oliviers de Begnins: Nathalie et Frederic Naef (Part 1)",
+  "date": "2026-12-17T10:20:30+00:00"
+ },
+ {
   "id": "sky8kxdrFcA",
   "title": "Pas de Black Friday pour Carole !",
   "date": "2026-11-30T16:04:01+00:00"
@@ -66,15 +76,5 @@ window.RL.videos = [
   "id": "58IibS74Ovw",
   "title": "Opératon Carac Rose",
   "date": "2026-11-19T11:15:45+00:00"
- },
- {
-  "id": "wxt3hRvc-t4",
-  "title": "Moulage de Vulves: Les fondatrices de Baume",
-  "date": "2026-11-18T15:39:16+00:00"
- },
- {
-  "id": "7zYPFudX9rc",
-  "title": "Les fondatrices de Baume (Part 1)",
-  "date": "2026-11-18T15:38:36+00:00"
  }
 ];
